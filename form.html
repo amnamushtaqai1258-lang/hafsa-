@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visitor Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Game</a>
+  <a href="form.html">Visitor Form</a>
+  <a href="products.html">Skin Care Products</a>
+  <a href="admin.html">Admin</a>
+</nav>
+
+<div class="container">
+
+  <h1>📋 Visitor Information Form</h1>
+
+  <form id="visitorForm">
+
+    <input type="text" placeholder="Enter Name" required>
+
+    <input type="email" placeholder="Enter Email" required>
+
+    <input type="tel" placeholder="Enter Phone Number" required>
+
+    <textarea placeholder="Enter Address"></textarea>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+</div>
+
+<script>
+
+document.getElementById("visitorForm")
+.addEventListener("submit", function(event){
+
+  event.preventDefault();
+
+  window.location.href = "products.html";
+
+});
+
+</script>
+
+</body>
+</html>

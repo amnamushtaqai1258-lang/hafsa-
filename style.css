@@ -1,0 +1,59 @@
+body{
+  border-radius:10px;
+  cursor:pointer;
+  background:#ff4081;
+  color:white;
+  font-size:18px;
+}
+
+button:hover{
+  background:#e91e63;
+}
+
+#gameArea{
+  width:90%;
+  height:450px;
+  background:white;
+  margin:20px auto;
+  border-radius:15px;
+  position:relative;
+  overflow:hidden;
+}
+
+.bubble{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  position:absolute;
+  cursor:pointer;
+}
+
+.rules{
+  background:white;
+  width:350px;
+  margin:auto;
+  padding:15px;
+  border-radius:10px;
+}
+
+input,
+textarea{
+  width:300px;
+  padding:12px;
+  margin:10px;
+  border-radius:10px;
+  border:1px solid gray;
+}
+
+.product-card{
+  width:250px;
+  background:white;
+  padding:15px;
+  margin:20px auto;
+  border-radius:15px;
+}
+
+.product-card img{
+  width:100%;
+  border-radius:10px;
+}

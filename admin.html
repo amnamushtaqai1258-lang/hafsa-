@@ -1,0 +1,42 @@
+<script>
+
+function addProduct(){
+
+  let name =
+  document.getElementById("productName").value;
+
+  let price =
+  document.getElementById("productPrice").value;
+
+  let image =
+  document.getElementById("productImage").value;
+
+  if(name === "" || price === "" || image === ""){
+
+    alert("Please fill all fields");
+
+    return;
+  }
+
+  let products =
+  JSON.parse(localStorage.getItem("products")) || [];
+
+  products.push({
+
+    name:Face Serum
+    price:Rs. 3000
+    image:https://images.unsplash.com/photo-1620916566398-39f1143ab7be
+
+  });
+
+  localStorage.setItem(
+    "products",
+    JSON.stringify(products)
+  );
+
+  alert("✅ Product Added Successfully!");
+
+  window.location.href = "products.html";
+}
+
+</script>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bubble Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Game</a>
+  <a href="form.html">Visitor Form</a>
+  <a href="products.html">Skin Care Products</a>
+  <a href="admin.html">Admin</a>
+</nav>
+
+<div class="container">
+
+  <h1>🎮 Bubble Shooter Game</h1>
+
+  <div class="rules">
+    <h2>Game Rules</h2>
+    <p>1. Click Start Game</p>
+    <p>2. Pop bubbles quickly</p>
+    <p>3. Each bubble = 1 score</p>
+    <p>4. Reach 30 score to WIN</p>
+    <p>5. Time limit = 30 seconds</p>
+  </div>
+
+  <button onclick="startGame()">Start Game</button>
+
+  <h2>⏰ Time: <span id="time">30</span></h2>
+  <h2>🏆 Score: <span id="score">0</span></h2>
+
+  <div id="gameArea"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
